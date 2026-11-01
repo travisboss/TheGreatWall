@@ -1,6 +1,6 @@
 !
 ! Title: Jefe The Great Wall DoH
-! Last modified: 2026-10-25T12:22:55.432Z
+! Last modified: 2026-11-01T14:05:40.142Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.12
 !
